@@ -16,8 +16,8 @@ Este repositorio contiene una solución completa al desafío de clusterización 
 
 1. Clonar el repositorio
 
-   git clone https://github.com/melissa-pajaro/challenge_seller_clusterization.git
-   cd challenge_seller_clusterization
+   git clone https://github.com/melissa-pajaro/challenge_seller_clustering.git
+   cd challenge_seller_clustering
 
 2. Crear entorno virtual (opcional)
 
